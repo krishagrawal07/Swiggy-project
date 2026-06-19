@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiggy Delivery Recovery Wireframes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <p class="eyebrow">PRODUCT CASE STUDY</p>
+      <h1>Delivery Recovery</h1>
+      <p class="intro">Clickable low-fidelity wireframes for improving the late-delivery experience on Swiggy.</p>
+    </div>
+
+    <nav aria-label="Wireframe scenarios">
+      <p class="nav-label">CUSTOMER JOURNEY</p>
+      <button class="scenario active" data-screen="tracking">
+        <span>01</span><strong>Standard tracking</strong><small>Order is on schedule</small>
+      </button>
+      <button class="scenario" data-screen="risk">
+        <span>02</span><strong>At-risk update</strong><small>Proactive communication</small>
+      </button>
+      <button class="scenario" data-screen="late">
+        <span>03</span><strong>Late recovery</strong><small>Self-serve help</small>
+      </button>
+      <button class="scenario" data-screen="options">
+        <span>04</span><strong>Resolution options</strong><small>Transparent choices</small>
+      </button>
+      <button class="scenario" data-screen="confirmed">
+        <span>05</span><strong>Recovery confirmed</strong><small>Next step is clear</small>
+      </button>
+      <button class="scenario" data-screen="feedback">
+        <span>06</span><strong>Post-delivery feedback</strong><small>Close the loop</small>
+      </button>
+    </nav>
+
+    <a class="prd-link" href="PRD.md">Read full PRD <span>&rarr;</span></a>
+  </aside>
+
+  <main class="workspace">
+    <header class="workspace-header">
+      <div>
+        <p class="eyebrow">WIREFRAME PROTOTYPE</p>
+        <h2 id="screenTitle">Standard tracking</h2>
+      </div>
+      <p id="screenNote">Baseline state before a delivery issue is detected.</p>
+    </header>
+
+    <section class="canvas">
+      <div class="annotation left-note" id="leftNote">
+        <strong>Design intent</strong>
+        <p>Keep the normal tracking experience familiar. Recovery appears only when it becomes useful.</p>
+      </div>
+
+      <div class="phone" aria-live="polite">
+        <div class="phone-bar"><span>9:41</span><span>o o o</span></div>
+        <div class="app-header">
+          <button class="icon-button" aria-label="Back" data-action="back">&larr;</button>
+          <div>
+            <strong>Track your order</strong>
+            <small>Order #SWG4816</small>
+          </div>
+          <button class="icon-button" aria-label="Help" data-action="help">?</button>
+        </div>
+
+        <div id="screenContent" class="screen-content"></div>
+
+        <div class="home-indicator"></div>
+      </div>
+
+      <div class="annotation right-note" id="rightNote">
+        <strong>Product signal</strong>
+        <p>The order is visible in one shared timeline for customers, support, and operations.</p>
+      </div>
+    </section>
+
+    <footer class="legend">
+      <span><i class="dot normal"></i> Standard state</span>
+      <span><i class="dot warning"></i> At-risk state</span>
+      <span><i class="dot danger"></i> Late state</span>
+      <span>Use the left navigation or in-screen buttons to move through the flow.</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
